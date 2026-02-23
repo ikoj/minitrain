@@ -1,5 +1,7 @@
 # Minitrain
-![Alt text](screenshot_001.png)
+![Alt text](screenshot_003.jpeg)
+
+
 A 3D steam train running on an oval track, built with Three.js.
 
 ## Features
