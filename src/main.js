@@ -366,7 +366,7 @@ controls.maxPolarAngle = Math.PI / 2 - 0.1;
 
 // --- Animation ---
 let pathT = 0;
-const pathSpeed = 0.0002;
+const pathSpeed = 0.0004;
 const wheelCircumference = 2 * Math.PI * wheelRadius;
 
 const clock = new THREE.Clock();
